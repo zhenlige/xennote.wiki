@@ -1,4 +1,6 @@
-**调律（tuning）**是将纯律音程映射到平均律的函数。
+**调律（tuning）**<!---->是将纯律音程映射到调整后大小的函数。
+
+**规则调律（regular tuning）**<!---->是满足可乘性的调律。本mod目前支持的调律均为规则调律。
 
 参见：[Xenharmonic Wiki的介绍（英语）](https://en.xen.wiki/w/Tuning_map)
 
