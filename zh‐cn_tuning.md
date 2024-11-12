@@ -16,3 +16,15 @@
 
 ## 拉伸
 拉伸（streching）指将音程代入幂函数$`y=x^\alpha`$中重新调整的过程
+
+## NBT格式
+* 通用
+  * <img src="https://zh.minecraft.wiki/images/Data_node_structure.svg" width="16" alt="复合标签"> 父标签
+    * <img src="https://zh.minecraft.wiki/images/Data_node_string.svg" width="16" alt="字符串"> **type**：调律类型
+      * 纯律及其拉伸：`ji`
+      * 平均律：`equal`
+      * 质因数映射：`primeMap`
+    * <img src="https://zh.minecraft.wiki/images/Data_node_double.svg" width="16" alt="双精度浮点数"> **stretch**：拉伸值，默认为1
+* 平均律：
+  * <img src="https://zh.minecraft.wiki/images/Data_node_structure.svg" width="16" alt="复合标签"> 父标签
+    * <img src="https://zh.minecraft.wiki/images/Data_node_double.svg" width="16" alt="双精度浮点数"> **ede**：
