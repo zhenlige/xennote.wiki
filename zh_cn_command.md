@@ -25,3 +25,7 @@
   * 显示调律`tuning`的SNBT表示。
 * `/tuning showall`
   * 显示所有世界调律的SNBT表示。
+
+## 更改
+### `/playsound`
+解除原版0.5~2倍变速的限制，可任意倍变速。
