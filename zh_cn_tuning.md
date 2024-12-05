@@ -66,5 +66,5 @@
 * `ji`：纯律；
 * `qcomMeantone`：[1/4音差中庸全音律](https://en.xen.wiki/w/Quarter-comma_meantone)；
 * `septQcomMeantone`：1/4音差中庸全音律，增加了[7限映射](https://en.xen.wiki/Septimal_meantone)，将7/4映射到增六度；
-* `argent`：[白银调律](https://en.xen.wiki/w/Logarithmic_approximants#Argent_temperament)
-* `argentHemi5ths`
+* `argent`：[白银调律](https://en.xen.wiki/w/Logarithmic_approximants#Argent_temperament)；
+* `argentHemi5ths`：白银调律下的[hemififths律制](https://en.xen.wiki/w/Hemififths)。
