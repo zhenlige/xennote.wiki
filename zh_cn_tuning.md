@@ -4,11 +4,11 @@
 微分音音符盒的音高由纯律相对音高和调律确定。在内部代码中，纯律的相对音高用原始比值表示，调律后的相对音高用自然对数值表示。
 
 ## 调律
-**调律（tuning）**<!---->是将纯律相对音高映射到调律后相对音高的函数$`f:ℚ_+\rightarrowℝ`$<!--GayHub特色，不支持mathbb，只能直接打了-->。**规则调律（regular tuning）**<!---->是满足可乘性的调律，即$`f(xy)=f(x)+f(y)`$，相同音程保持相同。除一种[特殊情况](#特殊情况)外，此mod目前支持的调律均为规则调律。
+**调律（tuning）**<!---->是将纯律相对音高映射到调律后相对音高的函数$`f:ℚ_+\rightarrowℝ`$<!--GayHub特色，不支持mathbb，只能直接打了-->。**规则调律（regular tuning）**<!---->是满足可乘性的调律，即$`f(xy)=f(x)+f(y)`$，相同音程保持相同。[良律（well temperament）](https://en.xen.wiki/w/Well_temperament)不是规则调律。除一种[特殊情况](#特殊情况)外，此mod目前支持的调律均为规则调律。
 
 参见：Xenharmonic Wiki：[调律系统](https://en.xen.wiki/w/Tuning_system)、[调律映射](https://en.xen.wiki/w/Tuning_map)（英语）
 
-目前支持3大类调律：
+此mod目前支持以下3大类调律。
 ### [纯律](https://en.xen.wiki/w/Just_intonation)及其拉伸
 不改变频率比（即$`f(x)=\ln\ x`$），或整体拉伸。
 
