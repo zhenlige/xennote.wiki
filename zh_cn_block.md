@@ -2,10 +2,10 @@
 支持[微分音](https://en.xen.wiki)调律。
 
 ### 合成方式
-![第一行3个红石粉，第二行居中放置一个原版音符盒，第三行两端2个红石粉](../../blob/main/recipe.png?raw=true)
+![第一行3个红石粉，第二行居中放置一个原版音符盒，第三行两端2个红石粉](../blob/main/recipe.png?raw=true)
 
 ### GUI
-![GUI截图](../../blob/main/zh-cn.png?raw=true)
+![GUI截图](../blob/main/zh-cn.png?raw=true)
 * **分子**、**分母**：纯律相对音高的分子和分母。
 * **调律引用**：决定微分音音符盒的调律来源。
   * **类型**：分为以下两种：
