@@ -12,3 +12,8 @@
   * **tuning**：调律信息，为下列之一：
     * <img src="https://zh.minecraft.wiki/images/Data_node_string.svg" width="16" alt="字符串"> 字符串，世界调律ID。
     * <img src="https://zh.minecraft.wiki/images/Data_node_structure.svg" width="16" alt="数据标签"> 调律的NBT表示。
+
+## 你知道吗
+* 微分音音符盒合成配方中，上方3个红石粉，下方2个红石粉，对应顶端纹理中间距之比为3∶2的两组等距平行线段。
+  * 这两组线段象征性地代表泛音列的频谱，或单音的周期。泛音列是音乐的数学理论基础。
+  * <span style="color:white">3∶2的比例关系源于作者的一段感情往事。</span>
