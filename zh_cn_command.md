@@ -8,7 +8,7 @@
   * `f`或`F`，表示3/2，如：`9edf`（相当于`9ed3/2`）；
   * `e`或`E`，表示自然常数，如：`17.3123ede`（相当于`17.3123`）；
   * `phi`或`Phi`，表示黄金分割比，如：`25edphi`。
-* 调律名称，包括由`/tuning create`创建的调律和内置调律；
+* 调律ID，包括由`/tuning create`创建的调律和内置调律；
 * 调律的[NBT](zh_cn_tuning#nbt格式)表示。
 
 ### `/tuning`
@@ -18,9 +18,9 @@
 * `/tuning set <from> <to> <tuning>`
   * 将坐标`from`和`to`围成的长方体区域内的微分音音符盒设置为调律`tuning`。
 * `/tuning create <id> <tuning>`
-  * 创建名称为`id`，值为`tuning`的世界调律。
+  * 创建ID为`id`，值为`tuning`的世界调律。
 * `/tuning remove <id> <tuning>`
-  * 删除名称为`id`的世界调律。
+  * 删除ID为`id`的世界调律。
 * `/tuning show <tuning>`
   * 显示调律`tuning`的SNBT表示。
 * `/tuning showall`
