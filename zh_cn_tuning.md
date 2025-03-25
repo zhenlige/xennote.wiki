@@ -27,9 +27,9 @@
 指定一部分质数，将频率比中相应的质因数映射到该调律中的大小（不进行拉伸），未指定的质因数保持原有大小或等比拉伸。
 * 例如：1/4音差中庸全音律下11/6的映射
   1. 质因数分解：$`\frac{11}{6}=2^{-1}\times3^{-1}\times11`$
-  2. 映射质因数（为简便起见，映射后的音程大小仍使用频率比表示）：$`2\rightarrow2, 3\rightarrow2\times\root4\of5`$
-  3. 未指定的质因数保持不变：$`11\rightarrow11`$
-  4. 重新组合：$`2^{-1}\times(2\times\root4\of5)^{-1}\times11=\frac{11}{4\times\root4\of5}`$
+  2. 映射质因数：$`2\rightarrow\ln\ 2, 3\rightarrow\ln\ 2+\frac14\ln\ 5`$
+  3. 未指定的质因数保持不变：$`11\rightarrow\ln\ 11`$
+  4. 重新组合：$`-1\times\ln\ 2-1\times\left(\ln\ 2+\frac14\ln\ 5\right)+\ln\ 11`$
 
 #### 特殊情况
 此mod在技术上并未限制将合数指定为质数映射的“质数”，因此可以实现某些包含非质数生成元的[子群](https://en.xen.wiki/w/Just_intonation_subgroup)的调律。mod会尝试尽可能多地映射纯律音高中的“质数”因数。
